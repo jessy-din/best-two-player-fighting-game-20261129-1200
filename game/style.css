@@ -1,0 +1,24 @@
+/* Emberfall Arena — page chrome: the canvas fills the window, nothing else loads. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a0614;
+  overflow: hidden;
+}
+
+#wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#game {
+  display: block;
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  background: #1a0b2e;
+  box-shadow: 0 0 80px rgba(255, 90, 20, 0.25);
+}
+
